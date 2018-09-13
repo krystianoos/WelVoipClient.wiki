@@ -6,4 +6,5 @@ Aplikacja oparta jest o bibliotekę android.net.rtp oraz o architekturę klient-
 * GSM-FR
 * GSM-EFR
 * G.711u
+
 Do każdego z kodeków przypisana jest  wartość przepustowości zgodna z [cisco](www.ciscopress.com/articles/article.asp?p=357102). Podczas połączenai czynność ta jest cyklicznie powtarzana. Podczas gdy warunki sieciowe ulegną zmianie, zmianie ulega również kodek
